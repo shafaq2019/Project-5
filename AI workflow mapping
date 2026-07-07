@@ -1,0 +1,23 @@
+
+ AI Workflow Analyst journey: 
+
+This week I learned process mapping — the skill of turning how a business actually works into clear, unambiguous logic.
+
+I mapped a student admission process (a domain I know well from 8 years in education): screening, admission tests, interviews, rejection paths, and a reattempt loop.
+
+My biggest lessons:
+🔹 Every decision must be an explicit diamond with a Yes/No question — hidden decisions are where automation breaks
+🔹 The action → decision pattern: do the step first, then evaluate its result
+🔹 "Fail" paths must go somewhere — loop back or end. Dead ends are logic bugs
+
+My first draft had decisions hiding on arrow labels and dead-end branches. Five revisions later, the logic is sound — and that iteration process taught me more than any tutorial.
+
+Tools: Lucidchart + draw.io (both free)
+Project on GitHub: https://lucid.app/lucidchart/b159613f-bb6a-413d-8f5a-88822297d7da/edit?invitationId=inv_a49381b4-68f5-48a0-96a3-b0b5f11ec4fb
+
+
+Next up: automating workflows with Zapier, then prompt engineering, LangChain, and AI agents over the next 3 weeks.
+
+If you're also transitioning into AI-focused roles, happy to connect and share notes! 🚀
+
+#AIWorkflowAnalyst #ProcessMapping #BusinessAnalysis #CareerTransition #LearningInPublic #DataAnalytics
